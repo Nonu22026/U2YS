@@ -1,2 +1,2 @@
 # U2YS
-Website for U2YS fundraiser
+Website for U2YS fundraising
